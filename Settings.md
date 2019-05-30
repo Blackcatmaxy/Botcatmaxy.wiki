@@ -3,10 +3,10 @@ All the commands here require the administration permission
 * **!addbadword** 
 Usage: !addbadword word, (optionable)euphemism, (optional)size of warning
 
-* ** !removebadword **
+* **!removebadword**
 Usage: !removebadword word
 
-* ** !toggleinvitewarn **
+* **!toggleinvitewarn**
 Literally just write that and it will toggle it
 
 * ** !logs setchannel **
