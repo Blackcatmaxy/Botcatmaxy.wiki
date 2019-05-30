@@ -1,20 +1,20 @@
 All the commands here require the administration permission
 
-***!addbadword** 
+* **!addbadword** 
 Usage: !addbadword word, (optionable)euphemism, (optional)size of warning
 
-*** !removebadword **
+* ** !removebadword **
 Usage: !removebadword word
 
-*** !toggleinvitewarn **
+* ** !toggleinvitewarn **
 Literally just write that and it will toggle it
 
-*** !logs setchannel **
+* ** !logs setchannel **
 Sets the channel you wrote that in to be the channel for all the logs
 
-*** !logs togglelogdeleted**
+* ** !logs togglelogdeleted**
 Literally just write that and it will toggle it
 
-*** !allowwarn**
+* ** !allowwarn**
 Usage: !allowwarn @role
 Allows that role to warn people even if they don’t have ban permission
