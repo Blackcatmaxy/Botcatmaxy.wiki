@@ -9,10 +9,10 @@ Usage: !removebadword word
 * **!toggleinvitewarn**
 Literally just write that and it will toggle it
 
-* ** !logs setchannel **
+* **!logs setchannel**
 Sets the channel you wrote that in to be the channel for all the logs
 
-* ** !logs togglelogdeleted**
+* **!logs togglelogdeleted**
 Literally just write that and it will toggle it
 
 * ** !allowwarn**
