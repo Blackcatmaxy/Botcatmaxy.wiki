@@ -1,8 +1,5 @@
-* **!commands**
-Links to this page!
-
 * **!help**
-Tells toy to use !commands for commands and links to github 
+Links to this page for commands and links to this GitHub 
 
 * **!badwords**
 DMs you all the bad words (now with euphemisms!)
