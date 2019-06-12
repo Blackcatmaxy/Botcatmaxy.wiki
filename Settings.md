@@ -7,13 +7,13 @@ Usage: !addbadword word, (optionable)euphemism, (optional)size of warning
 Usage: !removebadword word
 
 * **!toggleinvitewarn**
-Literally just write that and it will toggle it
+Toggles warning people if they post a discord invite link
 
 * **!logs setchannel**
 Sets the channel you wrote that in to be the channel for all the logs
 
 * **!logs togglelogdeleted**
-Literally just write that and it will toggle it
+Toggles logging deleted messages (requires you to set a log channel with !logs setchannel)
 
 * **!allowwarn**
 Usage: !allowwarn @role
