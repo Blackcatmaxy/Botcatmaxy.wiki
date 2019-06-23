@@ -1,8 +1,4 @@
 All the commands here require the administration permission
-
-* **!toggleinvitewarn**
-Toggles warning people if they post a discord invite link
-
 * **!logs setchannel**
 Sets the channel you wrote that in to be the channel for all the logs
 
@@ -10,5 +6,9 @@ Sets the channel you wrote that in to be the channel for all the logs
 Toggles logging deleted messages (requires you to set a log channel with !logs setchannel)
 
 * **!allowwarn**
-Usage: !allowwarn @role
+Usage: !allowwarn (mention role or paste role ID here)
 Allows that role to warn people even if they don’t have ban permission
+
+* **!removewarnability**
+Usage: !removewarnability (mention role or paste role ID here)
+Removes the ability for that role to warn people even if they don’t have ban permission
