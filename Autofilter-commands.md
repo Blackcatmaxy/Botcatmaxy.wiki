@@ -4,8 +4,8 @@
 DMs information about the auto filter
 
 **All commands below require administrator permission**
-* *+ addbadword** 
-Usage: !addbadword word, (optionable)euphemism, (optional)size of warning
+* **+ addbadword** 
+Usage: + addbadword word, (optionable)euphemism, (optional)size of warning
 
 * **+ removebadword**
 Usage: !removebadword word
@@ -13,3 +13,13 @@ Usage: !removebadword word
 * **+ channeltoggle**
 Toggles auto-mod in that channel
 
+* **+ addignoredrole**
+Usage: + addignoredrole (mention role or paste role ID here) 
+Makes the role unable to be warned
+
+* **+ removeignoredrole**
+Usage: + removeignoredrole (mention role or paste role ID here) 
+Makes the role unable to be warned able to be warned
+
+* **+ toggleinvitewarn**
+Toggles being warned for posting discord invites
