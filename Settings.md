@@ -1,11 +1,5 @@
 All the commands here require the administration permission
 
-* **!addbadword** 
-Usage: !addbadword word, (optionable)euphemism, (optional)size of warning
-
-* **!removebadword**
-Usage: !removebadword word
-
 * **!toggleinvitewarn**
 Toggles warning people if they post a discord invite link
 
