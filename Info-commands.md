@@ -1,8 +1,8 @@
 * **!help**
 Links to this page for commands and links to this GitHub 
 
-* **!badwords**
-DMs you all the bad words (now with euphemisms!)
+* **!filter info** (optionally add "e" or "explicit" with permission to warn to see explicit info)
+DMs information about the auto filter
 
 * **!moderationinfo**
 Shows all the roles that can warn and if invites are allowed
