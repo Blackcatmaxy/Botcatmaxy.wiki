@@ -7,6 +7,10 @@ DMs information about the auto filter
 * **+ addbadword** 
 Usage: + addbadword word, (optionable)euphemism, (optional)size of warning
 
+* **+ togglecontainword** 
+Usage: + togglecontainword word
+Toggles if the word will result in an infraction when it's inside of another word
+
 * **+ removebadword**
 Usage: !removebadword word
 
