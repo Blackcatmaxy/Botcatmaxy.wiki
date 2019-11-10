@@ -1,6 +1,6 @@
 * **!warn [requires ban permission or have a role that allows warn]**
 Usage: !warn @user, (optional)size, reason
-* **!dmwarns (alias: !dminfractions, !dmwarnings)** DMs your or the specified person warnings
+* **!dmwarns (alias: !dminfractions, !dmwarnings)** [Use in the bot's DMs] DMs your or the specified person warnings in a specified guild both you, the bot, and the user share
 Usage: !dmwarns (optional @user, # of warns to show)
 * **!warns (aliases: !infractions, !warnings) [requires ban permission or have a role that allows warn]** Replies with your or the specified person warnings
 Usage: !warns (optional @user, # of warns to show)
@@ -12,6 +12,7 @@ Usage: !kickwarn @user, (optional)size, reason
 
 * **!tempban (aliases: !tban, temp-ban) [requires ban permission]**
 Usage: !tempban user, time, reason
+Can also be used to lengthen or if you have admin also shorten
 (Time only works with h and d right now but also supports decimals)
 
 * **!tempbanwarn (aliases: !tbanwarn, !temp-banwarn, !tempbanandwarn) [requires ban permission]**
@@ -20,6 +21,7 @@ Usage: !tempbanwarn user, time, (optional)size, reason
 
 * **!tempmute (aliases: !tmute, temp-mute) [requires kick permission]**
 Usage: !tempmute user, time, reason
+Can also be used to lengthen or if you have admin also shorten
 (Time only works with h and d right now but also supports decimals)
 
 * **!tempmutewarn (aliases: !tmutewarn, !temp-mutewarn, !tempmuteandwarn) [requires kick permission]**
