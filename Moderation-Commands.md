@@ -1,3 +1,5 @@
+* **!setslowmode [requires channel edit perms]** Lets you set slowmode more precisely than the client lets users, but is still limited to seconds between 0 and 6 hours
+Usage !setslowmode time
 * **!warn [requires ban permission or have a role that allows warn]**
 Usage: !warn @user, (optional)size, reason
 * **!dmwarns (alias: !dminfractions, !dmwarnings)** [Use in the bot's DMs] DMs your or the specified person warnings in a specified guild both you, the bot, and the user share
