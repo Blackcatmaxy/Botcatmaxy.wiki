@@ -29,3 +29,7 @@ Can also be used to lengthen or if you have admin also shorten
 * **!tempmutewarn (aliases: !tmutewarn, !temp-mutewarn, !tempmuteandwarn) [requires kick permission]**
 Usage: !tempmutewarn user, time, (optional)size, reason
 (Time only works with h and d right now but also supports decimals)
+
+* **!id tempban (aliases: !id tban, !id temp-ban)
+Usage: !tempmutewarn user, time, (optional)size, reason
+Will let you override previous tempban with confirmation
