@@ -12,24 +12,24 @@ Usage: !removewarn, @user, infraction#
 * **!kickwarn (alias: !kickandwarn, !warnkick, !warnandkick)  [requires kick permission]** kicks and warns a person
 Usage: !kickwarn @user, (optional)size, reason
 
-* **!tempban (aliases: !tban, temp-ban) [requires ban permission]**
-Usage: !tempban user, time, reason
-Can also be used to lengthen or if you have admin also shorten
+* **!tempban (aliases: !tban, temp-ban) [requires ban permission]**  
+Usage: !tempban user, time, reason  
+Can also be used to lengthen or if you have admin also shorten  
 (Time only works with h and d right now but also supports decimals)
 
-* **!tempbanwarn (aliases: !tbanwarn, !temp-banwarn, !tempbanandwarn) [requires ban permission]**
-Usage: !tempbanwarn user, time, (optional)size, reason
+* **!tempbanwarn (aliases: !tbanwarn, !temp-banwarn, !tempbanandwarn) [requires ban permission]**  
+Usage: !tempbanwarn user, time, (optional)size, reason  
 (Time only works with h and d right now but also supports decimals)
 
-* **!tempmute (aliases: !tmute, temp-mute) [requires kick permission]**
-Usage: !tempmute user, time, reason
-Can also be used to lengthen or if you have admin also shorten
+* **!tempmute (aliases: !tmute, temp-mute) [requires kick permission]**  
+Usage: !tempmute user, time, reason  
+Can also be used to lengthen or if you have admin also shorten  
 (Time only works with h and d right now but also supports decimals)
 
-* **!tempmutewarn (aliases: !tmutewarn, !temp-mutewarn, !tempmuteandwarn) [requires kick permission]**
-Usage: !tempmutewarn user, time, (optional)size, reason
+* **!tempmutewarn (aliases: !tmutewarn, !temp-mutewarn, !tempmuteandwarn) [requires kick permission]**  
+Usage: !tempmutewarn user, time, (optional)size, reason  
 (Time only works with h and d right now but also supports decimals)
 
 * **!id tempban (aliases: !id tban, !id temp-ban) [requires kick permission]**  
-Usage: !id tempban userID, time, (optional)size, reason
+Usage: !id tempban userID, time, (optional)size, reason  
 Will let you override previous tempban with confirmation
