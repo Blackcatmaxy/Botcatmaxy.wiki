@@ -1,29 +1,29 @@
 **All these commands start with "!filter" or "!automod" in place of +**
 
-* **+ info** (optionally add "e" or "explicit" with permission to warn to see explicit info)
+* **+ info** (optionally add "e" or "explicit" with permission to warn to see explicit info)  
 DMs information about the auto filter
 
-**All commands below require administrator permission**
-* **+ addbadword** 
+**All commands below require administrator permission**  
+* **+ addbadword**  
 Usage: + addbadword word, (optionable)euphemism, (optional)size of warning
 
 * **+ togglecontainword** 
-Usage: + togglecontainword word
+Usage: + togglecontainword word  
 Toggles if the word will result in an infraction when it's inside of another word
 
-* **+ removebadword**
+* **+ removebadword**  
 Usage: !removebadword word
 
 * **+ channeltoggle**
 Toggles auto-mod in that channel
 
-* **+ addignoredrole**
-Usage: + addignoredrole (mention role or paste role ID here) 
+* **+ addignoredrole**  
+Usage: + addignoredrole (mention role or paste role ID here)  
 Makes the role unable to be warned
 
 * **+ removeignoredrole**
-Usage: + removeignoredrole (mention role or paste role ID here) 
+Usage: + removeignoredrole (mention role or paste role ID here)  
 Makes the role unable to be warned able to be warned
 
-* **+ toggleinvitewarn**
+* **+ toggleinvitewarn**  
 Toggles being warned for posting discord invites
