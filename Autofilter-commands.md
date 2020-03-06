@@ -27,3 +27,11 @@ Makes the role unable to be warned able to be warned
 
 * **+ toggleinvitewarn**  
 Toggles being warned for posting discord invites
+
+* **+ addallowedlink**
+Usage: + addallowedlink (link like "youtube.com")
+Adds link to whitelist of allowed links
+
+* **+ removeallowedlink**
+Usage: + removeallowedlink (link like "google.com")
+Removes link from whitelist and disables whitelist if only link 
