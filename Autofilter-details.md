@@ -8,7 +8,7 @@ First the bot goes through the message, makes all letters lowercase, and replace
 * "8" replaced with "b"
 * "3" replaced with "e"
 * "$" replaced with "s"
-* "@" and "4" replaced with a
+* "@" and "4" replaced with "a"
 * All punctuation and other symbols are stripped
 
 For bad words that can be contained in other words, spaces are ignored
