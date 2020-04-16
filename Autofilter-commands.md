@@ -34,4 +34,12 @@ Adds link to whitelist of allowed links
 
 * **+ removeallowedlink**
 Usage: + removeallowedlink (link like "google.com")
-Removes link from whitelist and disables whitelist if only link 
+Removes link from whitelist and disables whitelist if only link
+
+* **+ addallowedlinkrole** 
+Usage: + addallowedlinkrole (role name or ID)
+Makes role ignore link filtering
+
+* **+ removeallowedlinkrole** 
+Usage: + removeallowedlinkrole (role name or ID)
+Makes role that ignored link filtering now subject to it
