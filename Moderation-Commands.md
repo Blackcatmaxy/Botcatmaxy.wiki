@@ -1,11 +1,14 @@
 * **!setslowmode [requires channel edit perms]** Lets you set slowmode more precisely than the client lets users, but is still limited to seconds between 0 and 6 hours  
-Usage !setslowmode time  
+Usage !setslowmode, time  
+
+* **!deletemany (alias: !delete, !clean, !purge, !clear) [requires channel manage message perms]** Lets you clean up messages either just in a channel, or belonging to a user in the channel 
+Usage !deletemany, number, (optional user)
 
 * **!warn [requires ban permission or have a role that allows warn]**  
-Usage: !warn @user, (optional)size, reason
+Usage: !warn @user, (optional size), reason
 
 * **!dmwarns (alias: !dminfractions, !dmwarnings)** [Use in the bot's DMs] DMs your or the specified person warnings in a specified guild both you, the bot, and the user share  
-Usage: !dmwarns (optional @user, # of warns to show)  
+Usage: !dmwarns, (optional user), # of warns to show  
 
 * **!warns (aliases: !infractions, !warnings) [requires ban permission or have a role that allows warn]** Replies with your or the specified person warnings  
 Usage: !warns (optional @user, # of warns to show)  
