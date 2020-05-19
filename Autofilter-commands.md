@@ -1,6 +1,6 @@
 **All these commands start with "!filter" or "!automod" in place of +**
 
-* **+ info** (optionally add "e" or "explicit" with permission to warn to see explicit info)  
+* **+ info** [DMs only] (optionally add "e" or "explicit" with permission to warn to see explicit info)  
 DMs information about the auto filter
 
 **All commands below require administrator permission**  
