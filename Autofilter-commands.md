@@ -43,3 +43,5 @@ Makes role ignore link filtering
 * **+ removeallowedlinkrole** 
 Usage: + removeallowedlinkrole (role name or ID)
 Makes role that ignored link filtering now subject to it
+
+* **+ togglenamefilter**
