@@ -45,3 +45,4 @@ Usage: + removeallowedlinkrole (role name or ID)
 Makes role that ignored link filtering now subject to it
 
 * **+ togglenamefilter**
+Toggle moderation of usernames using the same bad word system as messages
