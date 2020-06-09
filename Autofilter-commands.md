@@ -45,6 +45,5 @@ Usage: + removeallowedlinkrole (role name or ID)
 Makes role that ignored link filtering now subject to it
 
 * **+ togglenamefilter**
-Toggle moderation of usernames using the same bad word system as messages 
-
+Toggle moderation of usernames using the same bad word system as messages           
 **Note**: Setting of a backup channel using "!logs setbackupchannel" in a channel everyone can see is recommended in case of users with closed DMs 
