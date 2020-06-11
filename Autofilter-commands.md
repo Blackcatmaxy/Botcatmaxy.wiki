@@ -47,3 +47,7 @@ Makes role that ignored link filtering now subject to it
 * **+ togglenamefilter**
 Toggle moderation of usernames using the same bad word system as messages           
 **Note**: Setting of a backup channel using "!logs setbackupchannel" in a channel everyone can see is recommended in case of users with closed DMs 
+
+* **+ setmaxnewlines**  
+Usage: + removeallowedlinkrole (number to specify maximum, or negative number or "null" or "none" to disable)  
+Sets maximum amount of "new lines" allowed in a message  
