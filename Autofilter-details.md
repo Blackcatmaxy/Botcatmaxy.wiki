@@ -11,5 +11,5 @@ First the bot goes through the message, makes all letters lowercase, and replace
 * "@" and "4" replaced with "a"
 * All punctuation and other symbols are stripped
 
-For bad words that can be contained in other words, spaces are ignored
+For bad words that can be contained in other words, spaces are ignored  
 For bad words that can't be contained in other words, each series of letters separated by a space is separated and each one is compared to the bad word 
