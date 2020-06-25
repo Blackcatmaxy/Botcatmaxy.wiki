@@ -1,4 +1,4 @@
-* **!report** [Usable only in bot DM] Lets you make a report in a server that supports them (note, will list all servers) 
+* **!report** [Usable only in bot DMs] Lets you make a report in a server that supports them (note, will list all mutual servers with the bot) 
 
 * **!setreportchannel [Requires admin perm]** Sets the channel reports are sent to, required for them to work.
 Usage: !setreportchannel inside the channel 
