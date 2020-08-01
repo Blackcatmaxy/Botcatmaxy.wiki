@@ -60,3 +60,6 @@ Adds server to whitelist so that invites leading to that server won't be filtere
 * **+unwhitelistguild**
 Usage: + unwhitelistguild (Server ID)
 Removes server from whitelist so that invites leading to that server will be filtered  
+
+* **+togglezalgoallowed**
+Toggle filtering of zalgo
