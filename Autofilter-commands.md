@@ -52,14 +52,14 @@ Toggle moderation of usernames using the same bad word system as messages
 Usage: + removeallowedlinkrole (number to specify maximum, or negative number or "null" or "none" to disable)  
 Sets maximum amount of "new lines" allowed in a message  
 
-* **+whitelistguild**
+* **+ whitelistguild**
 Usage: + whitelistguild (Server ID)
 Adds server to whitelist so that invites leading to that server won't be filtered  
 **Note** Your server is not currently included by default. You should use this command with your servers ID as well as other potential servers.
 
-* **+unwhitelistguild**
+* **+ unwhitelistguild**
 Usage: + unwhitelistguild (Server ID)
 Removes server from whitelist so that invites leading to that server will be filtered  
 
-* **+togglezalgoallowed**
+* **+ togglezalgoallowed**
 Toggle filtering of zalgo
